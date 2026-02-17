@@ -30,6 +30,10 @@ Welcome to the **OpenSecureConf** documentation. OpenSecureConf is a secure, dis
 - [API Development](API-Development)
 - [Contributing](Contributing)
 
+### Client Examples
+- [Python](Python-Client-Examples)
+- [JSript/Ts](TypeScript-JavaScript-Client-Examples)
+ 
 ## 🚀 Quick Links
 
 - [GitHub Repository](https://github.com/lordraw77/OpenSecureConf)
