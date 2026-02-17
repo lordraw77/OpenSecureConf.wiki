@@ -10,14 +10,14 @@ Welcome to the **OpenSecureConf** documentation. OpenSecureConf is a secure, dis
 - [Configuration](Configuration)
 
 ### Core Features
-- [Encryption & Security](Encryption-and-Security)
+- [Encryption & Security](Encryption-&-Security)
 - [API Reference](API-Reference)
 - [Cluster Mode](Cluster-Mode)
 - [Server-Sent Events (SSE)](Server-Sent-Events)
 
 ### Operations
-- [Backup & Restore](Backup-and-Restore)
-- [Monitoring & Metrics](Monitoring-and-Metrics)
+- [Backup & Restore](Backup-&-Restore)
+- [Monitoring & Metrics](Monitoring-&-Metrics)
 - [Logging](Logging)
 
 ### Deployment
