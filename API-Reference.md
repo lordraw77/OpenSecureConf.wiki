@@ -601,7 +601,7 @@ API information and health check.
 ```json
 {
   "name": "OpenSecureConf API",
-  "version": "2.2.0",
+  "version": "3.1.0",
   "description": "REST API for encrypted configuration management",
   "status": "operational",
   "cluster": {
@@ -688,7 +688,7 @@ Currently, OpenSecureConf does not implement rate limiting. Consider using a rev
 
 ## API Versioning
 
-Current version: **v2.2.0**
+Current version: **v3.1.0**
 
 The API version is included in the root endpoint response. Breaking changes will increment the major version.
 

@@ -555,7 +555,7 @@ aws s3 cp "$BACKUP_DIR/backup-$DATE.json" s3://my-backups/opensecureconf/
 - `latest` - Latest stable release
 - `3.1.0` -  SSE
 - `3.0.0` - Multi-environment support (breaking changes)
-- `2.2.0` - HTTPS/SSL support   
+- `3.1.0` - HTTPS/SSL support   
 - `2.1.0` - Clustering support
 - `2.0.0` - Initial stable release
 

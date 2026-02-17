@@ -260,7 +260,7 @@ load_dotenv()
 On startup, OpenSecureConf validates configuration and reports issues:
 
 ```
-🚀 OpenSecureConf API v2.2.0 Starting...
+🚀 OpenSecureConf API v3.1.0 Starting...
 ============================================================
 
 ✅ Configuration validated:
