@@ -1,5 +1,3 @@
-# OpenSecureConf Admin GUI — Documentation
-
 > **Angular-based web interface for managing OpenSecureConf encrypted configuration entries.**
 
 ---
