@@ -4,22 +4,22 @@
 
 ## Table of Contents
 
-1. [[Overview](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#overview)](#overview)
-2. [[Getting Started](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#getting-started)](#getting-started)
-3. [[Navigation](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#navigation)](#navigation)
-4. [[Pages](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#pages)](#pages)
-   - [[Dashboard](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#dashboard)](#dashboard)
-   - [[Configurations](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#configurations)](#configurations)
-   - [[Cluster Status](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#cluster-status)](#cluster-status)
-   - [[SSE Stats](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#sse-stats)](#sse-stats)
-   - [[Metrics](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#metrics)](#metrics)
-   - [[Backup & Restore](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#backup--restore)](#backup--restore)
-5. [[UI Features](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#ui-features)](#ui-features)
-   - [[Theme Toggle (Dark / Light Mode)](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#theme-toggle-dark--light-mode)](#theme-toggle-dark--light-mode)
-   - [[Connection Status Indicator](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#connection-status-indicator)](#connection-status-indicator)
-   - [[Hierarchical Categories](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#hierarchical-categories)](#hierarchical-categories)
-   - [[Environment Tags](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#environment-tags)](#environment-tags)
-6. [[Configuration Form](https://claude.ai/chat/9038e1a1-c4ad-4e69-861c-302ca72ed500#configuration-form)](#configuration-form)
+1. [[Overview](#overview)]
+2. [[Getting Started](#getting-started)]
+3. [[Navigation](#navigation)]
+4. [[Pages](#pages)]
+   - [[Dashboard](#dashboard)]
+   - [[Configurations](#configurations)]
+   - [[Cluster Status](#cluster-status)]
+   - [[SSE Stats](#sse-stats)]
+   - [[Metrics](#metrics)]
+   - [[Backup & Restore](#backup--restore)]
+5. [[UI Features](#ui-features)]
+   - [[Theme Toggle (Dark / Light Mode)](#theme-toggle-dark--light-mode)]
+   - [[Connection Status Indicator](#connection-status-indicator)]
+   - [[Hierarchical Categories](#hierarchical-categories)]
+   - [[Environment Tags](#environment-tags)]
+6. [[Configuration Form](#configuration-form)]
 
 ---
 
