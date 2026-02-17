@@ -32,7 +32,7 @@ Welcome to the **OpenSecureConf** documentation. OpenSecureConf is a secure, dis
 
 ### Client Examples
 - [Python](Python-Client-Examples)
-- [JSript/Ts](TypeScript-JavaScript-Client-Examples)
+- [TypeScript/JavaScript](TypeScript-JavaScript-Client-Examples)
  
 ## 🚀 Quick Links
 
