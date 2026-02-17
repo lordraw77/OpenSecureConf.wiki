@@ -35,7 +35,7 @@ Welcome to the **OpenSecureConf** documentation. OpenSecureConf is a secure, dis
 - [GitHub Repository](https://github.com/lordraw77/OpenSecureConf)
 - [API Documentation](API-Reference)
 - [Issues & Bug Reports](https://github.com/lordraw77/OpenSecureConf/issues)
-
+- [GUI] (OpenSecureConf Admin GUI)
 ## 📖 Overview
 
 OpenSecureConf provides:
